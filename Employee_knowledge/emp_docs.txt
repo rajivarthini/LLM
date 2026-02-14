@@ -1,0 +1,203 @@
+### Remote Work Policy 2026
+Employees may work remotely up to 3 days per week with manager approval.
+Core hours: 10:00–16:00 local time.
+Employees must maintain reliable internet connectivity.
+
+### Leave Policy
+Annual leave entitlement: 20 days.
+Medical leave requires documentation for absences exceeding 3 days.
+Unused leave may not carry forward beyond one year.
+
+### VPN Usage Policy
+All remote connections must use corporate VPN.
+Unauthorized access attempts are logged.
+VPN credentials must not be shared.
+
+### Password Policy
+Minimum 8 characters.
+Must include uppercase, lowercase, numeric, and special character.
+Passwords must not be reused for 3 cycles.
+
+### Data Security Guidelines
+Sensitive data must be encrypted at rest and in transit.
+Sharing confidential files externally requires management approval.
+
+### Code of Conduct
+Professional conduct required at all times.
+Harassment or discrimination may result in termination.
+
+### Device Usage Policy
+Only company-approved devices may access internal systems.
+Personal devices must meet security compliance standards.
+
+### Incident Reporting
+Security incidents must be reported within 2 hours.
+Reports must be filed through the internal security portal.
+
+### Performance Review Policy
+Annual reviews conducted in Q4.
+Performance ratings impact bonus eligibility.
+
+### Expense Reimbursement
+Submit receipts within 30 days for approval.
+Reimbursements processed within 14 working days.
+
+### Attendance Policy
+Employees must log attendance daily in the HR portal.
+Repeated absence without notice may lead to disciplinary action.
+
+### Training and Development Policy
+Employees must complete mandatory training modules annually.
+Certification programs require manager approval.
+
+### Confidentiality Agreement
+Employees must sign NDA during onboarding.
+Confidentiality obligations continue after termination.
+
+### IT Asset Management Policy
+All issued hardware must be returned upon resignation.
+Lost equipment must be reported immediately.
+
+### Workplace Safety Policy
+Employees must comply with safety regulations.
+Emergency evacuation drills conducted twice yearly.
+
+### Equal Opportunity Policy
+Employment decisions based on merit.
+Discrimination strictly prohibited.
+
+### Anti-Bribery Policy
+Accepting gifts exceeding company limits is prohibited.
+All conflicts of interest must be disclosed.
+
+### Overtime Policy
+Overtime requires prior manager approval.
+Compensation provided as per HR guidelines.
+
+### Work From Abroad Policy
+International remote work requires HR clearance.
+Employees must comply with local regulations.
+
+### Email Usage Policy
+Corporate email for business use only.
+Suspicious emails must be reported to IT.
+
+### Internet Usage Policy
+Access to illegal or inappropriate sites is prohibited.
+Usage may be monitored for compliance.
+
+### Business Travel Policy
+Travel requires advance approval.
+Expense claims must include detailed invoices.
+
+### Maternity Leave Policy
+Eligible employees receive paid maternity leave as per law.
+Return-to-work arrangements available.
+
+### Paternity Leave Policy
+Paid paternity leave granted as per policy terms.
+Requests must be submitted in advance.
+
+### Grievance Policy
+Employees may raise complaints confidentially.
+HR will investigate within 7 working days.
+
+### Remote Meeting Policy
+Employees must attend virtual meetings punctually.
+Video participation required unless exempted.
+
+### Cybersecurity Awareness Policy
+Mandatory annual cybersecurity training.
+Phishing simulations conducted periodically.
+
+### Data Retention Policy
+Employee records retained for regulatory compliance.
+Data deletion requests handled by HR.
+
+### Access Control Policy
+System access granted based on role.
+Privileges reviewed quarterly.
+
+### Backup Policy
+Company systems backed up daily.
+Backup restoration tested quarterly.
+
+### Social Media Policy
+Employees must not disclose confidential information online.
+Personal opinions must not represent company views.
+
+### Conflict of Interest Policy
+Employees must disclose external business interests.
+Approval required for secondary employment.
+
+### Dress Code Policy
+Professional attire required during office hours.
+Casual Fridays permitted.
+
+### Environmental Policy
+Employees encouraged to reduce paper usage.
+Energy-saving measures promoted.
+
+### Health Insurance Policy
+Company provides group health insurance coverage.
+Claims processed through approved providers.
+
+### Retirement Benefits Policy
+Provident fund contributions as per statutory norms.
+Retirement planning sessions available.
+
+### Internal Communication Policy
+Official announcements made via corporate portal.
+Unauthorized circulation prohibited.
+
+### Resignation Policy
+Notice period of 30 days required.
+Exit clearance mandatory before final settlement.
+
+### Probation Policy
+Probation period lasts 6 months.
+Confirmation subject to performance review.
+
+### Whistleblower Policy
+Employees may report unethical behavior anonymously.
+Protection against retaliation ensured.
+
+### Office Access Policy
+Access cards must be worn visibly.
+Lost cards must be deactivated immediately.
+
+### Work Allocation Policy
+Managers assign tasks based on project needs.
+Deadlines must be adhered to strictly.
+
+### Remote Equipment Policy
+Company may provide laptops for remote work.
+Equipment misuse may result in penalties.
+
+### Diversity and Inclusion Policy
+Company promotes inclusive workplace culture.
+Bias training conducted annually.
+
+### Leave Approval Workflow
+Leave requests submitted via HR portal.
+Manager approval required before leave commencement.
+
+### Emergency Leave Policy
+Emergency leave granted under exceptional circumstances.
+Documentation may be requested later.
+
+### Business Continuity Policy
+Critical operations maintained during disruptions.
+Employees must follow continuity procedures.
+
+### Performance Improvement Plan Policy
+Underperforming employees placed on PIP.
+Review conducted after 90 days.
+
+### Knowledge Sharing Policy
+Employees encouraged to document processes.
+Internal wiki used for sharing information.
+
+### Employee Recognition Policy
+Outstanding performance rewarded quarterly.
+Awards announced during company meetings.

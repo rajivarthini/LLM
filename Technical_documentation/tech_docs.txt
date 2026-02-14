@@ -1,0 +1,213 @@
+### Authentication Overview
+All API requests require the header:
+Authorization: Bearer <TOKEN>
+Unauthorized requests return HTTP 401.
+
+### OAuth Authorization Code Flow
+GET /oauth/authorize
+POST /oauth/token
+Clients exchange authorization code for access token.
+
+### Refresh Token
+POST /auth/token/refresh
+Requires valid refresh_token in request body.
+
+### User Creation
+POST /users
+{
+  "username": "john",
+  "email": "john@example.com",
+  "password": "SecurePass123!"
+}
+
+### User Retrieval
+GET /users/{id}
+Returns user profile information.
+
+### User Update
+PUT /users/{id}
+Updates user details such as name and email.
+
+### User Deletion
+DELETE /users/{id}
+Permanently removes user account.
+
+### File Upload
+POST /files
+Content-Type: multipart/form-data
+Maximum file size: 10MB.
+
+### File Download
+GET /files/{id}
+Returns previously uploaded file.
+
+### Health Endpoint
+GET /health
+Returns system operational status.
+
+### Version Info
+GET /version
+Returns API version and build information.
+
+### Webhook Registration
+POST /webhooks
+Registers callback URL for event notifications.
+
+### Webhook List
+GET /webhooks
+Returns all registered webhooks.
+
+### Webhook Deletion
+DELETE /webhooks/{id}
+Removes webhook subscription.
+
+### Payment Creation
+POST /payments
+Creates new payment request.
+
+### Payment Authorization
+POST /payments/{id}/authorize
+Reserves payment amount.
+
+### Payment Capture
+POST /payments/{id}/capture
+Finalizes authorized transaction.
+
+### Refund Payment
+POST /payments/{id}/refund
+Refunds full or partial payment.
+
+### Payment Status
+GET /payments/{id}
+Returns payment state.
+
+### Transaction History
+GET /payments/history
+Lists previous transactions.
+
+### Subscription Creation
+POST /payments/subscriptions
+Creates recurring subscription.
+
+### POST /auth/token/refresh
+Purpose: Generate new access token.
+Requires: refresh_token in body.
+
+### Subscription Update
+PUT /payments/subscriptions/{id}
+Modifies subscription plan.
+
+### Subscription Cancellation
+DELETE /payments/subscriptions/{id}
+Stops recurring billing.
+
+### Invoice Creation
+POST /payments/invoices
+Generates invoice document.
+
+### Invoice Download
+GET /payments/invoices/{id}
+Downloads invoice as PDF.
+
+### Password Reset Request
+POST /auth/password/forgot
+Sends reset token via email.
+
+### Password Reset Confirm
+POST /auth/password/reset
+Updates password using reset token.
+
+### Enable Two-Factor Authentication
+POST /users/me/2fa/enable
+Generates secret and QR code.
+
+### Verify Two-Factor Authentication
+POST /users/me/2fa/verify
+Confirms OTP setup.
+
+### Disable Two-Factor Authentication
+POST /users/me/2fa/disable
+Removes 2FA security.
+
+### Generate Recovery Codes
+POST /users/me/2fa/recovery-codes
+Creates backup authentication codes.
+
+### Bulk Import Users
+POST /users/import
+Uploads CSV or JSON user data.
+
+### Bulk Export Users
+GET /users/export
+Downloads user data.
+
+### Audit Logs
+GET /admin/audit-logs
+Returns system audit logs.
+
+### System Metrics
+GET /admin/metrics
+Returns CPU, memory, traffic data.
+
+### Role Assignment
+POST /admin/users/{id}/roles
+Assigns role to user.
+
+### Role Removal
+DELETE /admin/users/{id}/roles/{role}
+Removes assigned role.
+
+### Permission Assignment
+POST /admin/permissions/assign
+Grants specific permission.
+
+### Access Logs
+GET /admin/access-logs
+Returns login and request logs.
+
+### Search API
+GET /search?q={query}
+Returns search results.
+
+### Pagination Support
+GET /resources?page=1&limit=10
+Supports paginated results.
+
+### Filtering Support
+GET /resources?status=active
+Filters by parameters.
+
+### Sorting Support
+GET /resources?sort=created_at
+Sorts response results.
+
+### Rate Limiting
+Maximum 100 requests per minute per client.
+Exceeding limit returns HTTP 429.
+
+### WebSocket Connection
+GET /ws
+Provides real-time updates.
+
+### Streaming Endpoint
+GET /stream
+Returns streaming data response.
+
+### Notification Email
+POST /notifications/email
+Sends transactional email.
+
+### Notification SMS
+POST /notifications/sms
+Sends SMS notification.
+
+### Push Notification
+POST /notifications/push
+Sends mobile push alert.
+
+### Service Status
+GET /status
+Returns uptime and availability metrics.
+
+### API Gateway
+All requests pass through API gateway for authentication and throttling.

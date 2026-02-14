@@ -1,0 +1,319 @@
+### Password Reset Failure
+Issue: User cannot reset password due to expired token.
+Resolution: Generated new reset link via POST /auth/password/forgot and instructed user to check spam folder.
+
+### Account Locked Due to Multiple Attempts
+Issue: User exceeded maximum login attempts.
+Resolution: Verified identity and unlocked account after cooling period.
+
+### Payment Not Reflected
+Issue: Customer charged but no order confirmation.
+Resolution: Verified via GET /payments/{id}. Executed POST /payments/{id}/capture.
+
+### Subscription Cancellation
+Issue: Customer wants recurring billing stopped.
+Resolution: DELETE /payments/subscriptions/{id}. Confirmed access remains until cycle ends.
+
+### API Key Invalid
+Issue: 401 Unauthorized.
+Resolution: Key expired. Generated new key and updated Authorization header.
+
+### File Upload Error 413
+Issue: File exceeds maximum size.
+Resolution: Informed customer of 10MB limit and advised compression.
+
+### Refund Request
+Issue: Refund requested within 24 hours.
+Resolution: POST /payments/{id}/refund processed successfully.
+
+### Two-Factor Authentication Setup
+Issue: Unable to configure 2FA.
+Resolution: Regenerated QR code via POST /users/me/2fa/enable.
+
+### Email Verification Failure
+Issue: Verification email not received.
+Resolution: Resent verification via POST /users/me/email/verify.
+
+### Account Deactivation
+Issue: Customer wants temporary suspension.
+Resolution: POST /users/me/deactivate executed successfully.
+
+### Login Timeout Error
+Issue: Session expires immediately after login.
+Resolution: Cleared browser cookies and regenerated session token.
+
+### Payment Authorization Pending
+Issue: Payment stuck in pending state.
+Resolution: Confirmed authorization via GET /payments/{id} and manually captured funds.
+
+### Duplicate Charge Complaint
+Issue: Customer reports being charged twice.
+Resolution: Verified transactions and processed refund for duplicate payment.
+
+### Invalid Coupon Code
+Issue: Discount code not applied.
+Resolution: Confirmed code expiration and provided updated promotion.
+
+### Subscription Upgrade Request
+Issue: User wants higher-tier plan.
+Resolution: PUT /payments/subscriptions/{id} to update billing tier.
+
+### Subscription Downgrade Request
+Issue: User wants to reduce plan tier.
+Resolution: Scheduled downgrade effective next billing cycle.
+
+### Account Reactivation
+Issue: Previously deactivated account needs restoration.
+Resolution: POST /users/me/reactivate executed.
+
+### Payment Method Expired
+Issue: Card expired error.
+Resolution: User added new payment method via POST /payments/methods.
+
+### Missing Invoice
+Issue: Customer unable to download invoice.
+Resolution: Retrieved invoice via GET /payments/invoices/{id}.
+
+### Slow File Upload
+Issue: Upload speed very slow.
+Resolution: Recommended stable network and verified server load.
+
+### Webhook Failure
+Issue: Webhook not triggering.
+Resolution: Re-registered webhook using POST /webhooks.
+
+### Token Expiration Issue
+Issue: Access token expired unexpectedly.
+Resolution: Generated new token via POST /auth/token/refresh.
+
+### Unauthorized Access Attempt
+Issue: 403 Forbidden error.
+Resolution: Verified user role permissions.
+
+### Account Deletion Request
+Issue: User requests permanent deletion.
+Resolution: DELETE /users/me?mode=hard processed.
+
+### Soft Delete Request
+Issue: User wants temporary deletion.
+Resolution: DELETE /users/me?mode=soft executed.
+
+### Password Strength Error
+Issue: Password rejected during registration.
+Resolution: Advised minimum 8 characters with uppercase, lowercase, number, special character.
+
+### Email Change Request
+Issue: User wants to update email address.
+Resolution: PUT /users/me/email and re-verification required.
+
+### Session Revocation
+Issue: User wants to log out from all devices.
+Resolution: DELETE /users/{id}/sessions executed.
+
+### Avatar Upload Failure
+Issue: Unsupported image format.
+Resolution: Allowed formats: JPG, PNG. User re-uploaded successfully.
+
+### Bulk Import Failure
+Issue: CSV upload failed.
+Resolution: Corrected invalid entries and reprocessed POST /users/import.
+
+### Bulk Export Timeout
+Issue: Large export timing out.
+Resolution: Enabled background processing for GET /users/export.
+
+### Missing Notification
+Issue: SMS alert not received.
+Resolution: Verified via POST /notifications/sms resend.
+
+### Push Notification Error
+Issue: Mobile push not delivered.
+Resolution: Re-registered device and retried POST /notifications/push.
+
+### Email Delivery Delay
+Issue: Delay in transactional emails.
+Resolution: Checked SMTP logs and confirmed queued delivery.
+
+### Fraud Alert Triggered
+Issue: Transaction flagged suspicious.
+Resolution: Verified identity and released payment hold.
+
+### Currency Conversion Mismatch
+Issue: Amount differs after conversion.
+Resolution: Explained exchange rate fluctuation.
+
+### High API Usage Warning
+Issue: Exceeded rate limit.
+Resolution: Throttled requests; limit is 100 per minute.
+
+### Health Endpoint Check
+Issue: API appears down.
+Resolution: Verified GET /health status operational.
+
+### Version Compatibility Issue
+Issue: SDK not working.
+Resolution: Confirmed API version via GET /version.
+
+### WebSocket Disconnection
+Issue: Real-time updates disconnect.
+Resolution: Increased timeout and reconnected socket.
+
+### Permission Assignment Error
+Issue: Cannot assign role.
+Resolution: POST /admin/permissions/assign corrected.
+
+### Audit Log Inquiry
+Issue: Customer needs activity history.
+Resolution: Provided GET /users/{id}/activity output.
+
+### Invoice Format Request
+Issue: Need PDF invoice.
+Resolution: GET /payments/invoices/{id} returned PDF format.
+
+### Device Registration Failure
+Issue: Device not recognized.
+Resolution: Re-registered via secure device registration endpoint.
+
+### Account Suspension Appeal
+Issue: User disputes suspension.
+Resolution: Reviewed logs and reinstated account.
+
+### Change Password Failure
+Issue: Password change not saving.
+Resolution: Verified via POST /auth/password/reset.
+
+### Billing Cycle Clarification
+Issue: Confusion about billing date.
+Resolution: Explained recurring subscription schedule.
+
+### Partial Refund Request
+Issue: Wants partial refund.
+Resolution: Processed partial via POST /payments/charges/{id}/refund.
+
+### Data Retention Question
+Issue: User asks about data deletion.
+Resolution: Explained retention policy compliance.
+
+### Role Removal
+Issue: Remove admin privileges.
+Resolution: DELETE /admin/users/{id}/roles/{role} executed.
+
+### Maintenance Mode Access
+Issue: Cannot access during upgrade.
+Resolution: Confirmed maintenance window.
+
+### Feature Flag Activation
+Issue: Feature not visible.
+Resolution: Enabled via admin feature flags.
+
+### Backup Inquiry
+Issue: Asked about backup frequency.
+Resolution: Incremental hourly, full daily backups.
+
+### Disaster Recovery Question
+Issue: Service recovery time.
+Resolution: Explained disaster recovery plan.
+
+### Localization Error
+Issue: Wrong language displayed.
+Resolution: Updated via PUT /users/me/preferences.
+
+### Time Zone Mismatch
+Issue: Timestamp confusion.
+Resolution: Confirmed all stored in UTC.
+
+### Usage Analytics Concern
+Issue: Asked about data tracking.
+Resolution: Confirmed anonymized analytics only.
+
+### Secrets Management Inquiry
+Issue: Asked how API keys stored.
+Resolution: Stored in secure secrets manager.
+
+### Infrastructure Isolation
+Issue: Asked about production separation.
+Resolution: Confirmed dev and prod isolated.
+
+### Bulk User Removal
+Issue: Remove multiple users.
+Resolution: Processed via admin bulk operations.
+
+### Subscription Auto-Renew Off
+Issue: Disable renewal.
+Resolution: DELETE /payments/subscriptions/{id}.
+
+### Retry Failed Payment
+Issue: Payment failed.
+Resolution: Retried charge successfully.
+
+### Webhook Signature Verification
+Issue: Signature mismatch.
+Resolution: Validated webhook signing secret.
+
+### Audit Log Access
+Issue: Compliance audit requested.
+Resolution: Provided GET /admin/audit-logs.
+
+### System Metrics Request
+Issue: Performance stats needed.
+Resolution: GET /admin/metrics provided.
+
+### Access Control List Update
+Issue: Change ACL rules.
+Resolution: Updated fine-grained permissions.
+
+### Resource Ownership Dispute
+Issue: Ownership incorrect.
+Resolution: Updated resource owner mapping.
+
+### Data Validation Error
+Issue: Invalid JSON payload.
+Resolution: Corrected schema mismatch.
+
+### Schema Enforcement Error
+Issue: Payload rejected.
+Resolution: Ensured compliance with JSON schema.
+
+### CORS Policy Error
+Issue: Cross-origin blocked.
+Resolution: Updated allowed origins.
+
+### Temporary Token Request
+Issue: Limited-time access needed.
+Resolution: Issued temporary token.
+
+### Service Status Check
+Issue: Asked uptime.
+Resolution: GET /status returned operational metrics.
+
+### Queue Processing Delay
+Issue: Background job slow.
+Resolution: Scaled worker queue.
+
+### Job Scheduling Clarification
+Issue: Report timing question.
+Resolution: Explained scheduled cron jobs.
+
+### Data Archiving Request
+Issue: Retrieve archived data.
+Resolution: Restored archived records.
+
+### Log Retention Inquiry
+Issue: Asked retention duration.
+Resolution: Logs retained per compliance period.
+
+### SDK Version Issue
+Issue: Client SDK outdated.
+Resolution: Upgraded to supported version.
+
+### Sandbox Environment Access
+Issue: Need testing credentials.
+Resolution: Issued sandbox API keys.
+
+### Debug Mode Header
+Issue: Need request debugging.
+Resolution: Enabled debug headers.
+
+### Error Trace ID Inquiry
+Issue: Asked about error reference.
+Resolution: Provided trace ID for troubleshooting.

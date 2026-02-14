@@ -1,0 +1,154 @@
+### Force Majeure Clause
+Neither party shall be liable for failure to perform obligations due to events beyond reasonable control including natural disasters, war, terrorism, pandemics, or government restrictions.
+Affected party must notify the other within 10 days of occurrence.
+
+### Termination Clause
+Either party may terminate this agreement with 30 days written notice.
+Immediate termination permitted for material breach or unlawful conduct.
+
+### Confidentiality Clause
+Proprietary information shall not be disclosed without prior written consent.
+Confidentiality obligations survive termination for five years.
+
+### Data Protection Clause
+All personal data shall be processed in accordance with applicable data protection regulations.
+Data must be encrypted at rest and in transit.
+
+### Liability Limitation
+Total liability shall not exceed fees paid within the previous 12 months.
+Indirect or consequential damages are excluded.
+
+### Indemnification Clause
+Service provider agrees to indemnify client against claims arising from negligence or intellectual property infringement.
+
+### Non-Compete Clause
+Parties shall not engage in competing business activities for 12 months following contract termination.
+
+### Arbitration Clause
+Disputes shall be resolved through binding arbitration under agreed arbitration rules.
+
+### Governing Law Clause
+This agreement shall be governed by the laws of the jurisdiction specified in the contract.
+
+### Audit Rights
+Client may conduct compliance audits with 15 days written notice.
+
+### Intellectual Property Clause
+All intellectual property developed under this agreement remains property of the client unless otherwise stated.
+
+### Payment Terms Clause
+Invoices shall be payable within 30 days of issuance.
+
+### Late Payment Clause
+Late payments may incur interest at 2% per month.
+
+### Assignment Clause
+Neither party may assign rights or obligations without prior written consent.
+
+### Severability Clause
+If any provision is invalid, remaining provisions remain enforceable.
+
+### Amendment Clause
+Any amendments must be documented in writing and signed by both parties.
+
+### Entire Agreement Clause
+This contract constitutes the entire agreement between parties.
+
+### Notice Clause
+All official communications must be in writing and delivered to registered addresses.
+
+### Compliance Clause
+Parties must comply with all applicable laws and regulations.
+
+### Subcontracting Clause
+Subcontracting requires prior approval from the client.
+
+### Insurance Clause
+Service provider must maintain adequate insurance coverage during contract period.
+
+### Confidential Information Handling
+Confidential data must be stored securely and accessed only by authorized personnel.
+
+### Data Breach Notification Clause
+Data breaches must be reported within 72 hours of discovery.
+
+### Service Level Agreement Clause
+Service provider must meet uptime commitment of 99.5%.
+
+### Warranty Clause
+Service provider warrants services will be performed with reasonable care and skill.
+
+### Disclaimer Clause
+Services provided "as is" unless otherwise specified.
+
+### Non-Solicitation Clause
+Parties shall not solicit employees of the other party during the agreement term.
+
+### Export Control Clause
+Parties must comply with applicable export control regulations.
+
+### Privacy Compliance Clause
+Processing of personal data shall comply with GDPR or equivalent laws.
+
+### Records Retention Clause
+Business records shall be retained for minimum 7 years.
+
+### Escalation Clause
+Disputes shall first be escalated to senior management before arbitration.
+
+### Change Management Clause
+All change requests must follow documented change approval process.
+
+### Acceptance Testing Clause
+Deliverables subject to formal acceptance testing before approval.
+
+### Confidential Disclosure Procedure
+Disclosure permitted only under court order with prior notice.
+
+### Termination for Convenience
+Either party may terminate without cause with agreed notice period.
+
+### Survival Clause
+Certain clauses survive termination including confidentiality and indemnification.
+
+### Force Majeure Mitigation
+Affected party must take reasonable steps to mitigate impact.
+
+### Governing Language Clause
+Official contract language shall prevail in case of translation discrepancies.
+
+### Tax Responsibility Clause
+Each party responsible for its own taxes.
+
+### Limitation of Remedies Clause
+Remedies provided in contract are exclusive remedies.
+
+### No Waiver Clause
+Failure to enforce a provision does not constitute waiver.
+
+### Third Party Beneficiary Clause
+No third party shall have rights under this agreement.
+
+### Data Ownership Clause
+Client retains ownership of all submitted data.
+
+### Security Compliance Clause
+Service provider must follow industry-standard security practices.
+
+### Confidential Data Return Clause
+Upon termination, confidential data must be returned or destroyed.
+
+### Publicity Clause
+Neither party may use the other’s name for publicity without consent.
+
+### Ethical Standards Clause
+Parties must adhere to ethical business practices.
+
+### Environmental Compliance Clause
+Operations must comply with environmental laws.
+
+### Business Continuity Clause
+Service provider must maintain disaster recovery and business continuity plans.
+
+### Jurisdiction Clause
+Courts in specified jurisdiction shall have exclusive authority if arbitration fails.
